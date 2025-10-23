@@ -1,0 +1,11 @@
+:root{--bg1:#f0f9ff;--accent:#2563eb;--accent2:#06b6d4}
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body{margin:0;background:linear-gradient(135deg,var(--bg1),#e6f7ff);color:#062b3a}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.grid{display:grid;grid-template-columns:1fr 420px;gap:16px;max-width:1100px;margin:20px auto;padding:8px}
+.card{background:#fff;border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(7,17,34,0.06);transition:transform 0.2s}
+.ask-card textarea{width:100%;height:90px;border-radius:8px;padding:10px;border:1px solid #e6f7f9;resize:vertical}
+.row{display:flex;gap:8px;margin-top:8px;align-items:center}
+button{background:var(--accent);color:#fff;border:0;padding:8px 12px;border-radius:10px;cursor:pointer;box-shadow:0 6px 16px rgba(2,6,23,0.08)}
+.answer{margin-top:10px;background:linear-gradient(180deg,#f7ffff,#ffffff);padding:10px;border-radius:8px;min-height:120px;overflow:auto}
+.foot{max-width:1100px;margin:20px auto;padding:12px;color:#475569;text-align:center}

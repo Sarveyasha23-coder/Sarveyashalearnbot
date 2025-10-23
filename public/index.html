@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LearnBot — Render Ready</title><link rel="stylesheet" href="/style.css"><script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script></head>
+<body>
+<header class="top"><div class="logo">🤖 LearnBot</div><div class="tag">Fun AI tutor — Classes 1–12</div></header>
+<main class="grid">
+  <section class="card ask-card">
+    <h2>Ask the Robo-Teacher</h2>
+    <textarea id="question" placeholder="Ask e.g. Explain photosynthesis for Class 6"></textarea>
+    <div class="row"><select id="grade"><option>Class 6</option><option>Class 7</option><option>Class 8</option></select><button id="askBtn">Ask</button><button id="speakBtn">🔊 Speak</button></div>
+    <div id="answer" class="answer"></div>
+  </section>
+  <section class="card lab-card">
+    <h2>3D Learning Lab</h2>
+    <model-viewer src="/assets/robot.glb" alt="robot" camera-controls auto-rotate style="width:100%;height:260px"></model-viewer>
+    <div class="mini-row"><button id="solarBtn">Solar Tour</button><button id="bodyBtn">Human Body</button><button id="plantBtn">Plant Lab</button></div>
+  </section>
+  <section class="card games-card">
+    <h2>Mini Games & Rewards</h2>
+    <div id="xpDisplay">XP: <span id="xp">0</span></div>
+    <button id="startQuiz">Quick Quiz</button><div id="quizArea"></div>
+  </section>
+  <section class="card extras-card">
+    <h2>Extras</h2>
+    <button id="downloadWs">Download Worksheet (sample)</button>
+    <button id="openDashboard">Teacher Dashboard</button>
+  </section>
+</main>
+<footer class="foot">Made with ❤️ by Sarveyasha — Upload this folder to Render and set OPENAI_API_KEY</footer>
+<script src="/script.js"></script>
+</body></html>
